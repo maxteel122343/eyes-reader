@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">VibeViz</string>
+    <string name="tab_expressions">Expressions</string>
+    <string name="tab_gestures">Gestures</string>
+    <string name="tab_reader">Reader</string>
+    <string name="expressions_title">Face Analytics</string>
+    <string name="expressions_subtitle">MediaPipe Face Landmarker · 52 Blendshapes</string>
+    <string name="gestures_title">Gesture Lab</string>
+    <string name="gestures_subtitle">Combined Hand + Face Landmarker</string>
+    <string name="reader_title">Gesture Reader</string>
+    <string name="reader_subtitle">Local facial-gesture word stepping</string>
+    <string name="privacy_local_only">Processed locally on-device. No photos or video saved or sent.</string>
+    <string name="camera_permission_rationale">Camera access is required only while live tracking is enabled. Frames stay strictly on this device.</string>
+    <string name="camera_enable">Enable Camera</string>
+    <string name="camera_disable">Stop Camera</string>
+    <string name="camera_permission_denied">Camera permission denied. Enable it in Settings or use manual controls.</string>
+    <string name="ai_summary_title">Gemini Pattern Summary</string>
+    <string name="ai_summary_action">Generate Summary</string>
+    <string name="ai_summary_privacy_note">Sends only aggregated numeric blendshape scores — never images or video.</string>
+    <string name="reader_toggle_label">Facial gesture control</string>
+    <string name="reader_calibrate">Calibrate neutral</string>
+    <string name="reader_recalibrate">Recalibrate</string>
+    <string name="reader_guide_button">Gesture guide</string>
+    <string name="reader_prev_word">Previous word</string>
+    <string name="reader_next_word">Next word</string>
+    <string name="reader_reset">Start</string>
+</resources>

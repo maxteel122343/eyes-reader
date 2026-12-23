@@ -1,0 +1,6 @@
+{
+  "name": "VibeViz",
+  "description": "Real-time facial expression & gesture analytics dashboard with MediaPipe, Gemini AI summaries, and a facial gesture-controlled Reader mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
